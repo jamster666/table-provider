@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TABLE PROVIDER — Домашний интернет</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080d18;color:#fff}
+header{height:75px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#0d1525;border-bottom:1px solid #1b2b43}
+.logo{font-size:23px;font-weight:bold;letter-spacing:1px}
+.logo span{color:#279dff}
+nav a{color:#bdcce0;text-decoration:none;margin-left:25px;font-size:14px}
+nav a:hover{color:#36aaff}
+.hero{text-align:center;padding:110px 20px 100px;background:radial-gradient(ellipse at center,#15345a 0%,#080d18 70%)}
+.tag{color:#36aaff;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(38px,7vw,72px);margin:25px 0 15px}
+h1 span{color:#279dff}
+.hero p{color:#aabbd1;font-size:18px;line-height:1.6}
+.btn{display:inline-block;margin-top:30px;background:#1689ed;color:white;text-decoration:none;padding:15px 30px;border-radius:9px;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{background:#0873d0}
+section{padding:75px 7%}
+.heading{text-align:center;font-size:32px;margin-bottom:15px}
+.sub{text-align:center;color:#91a5bd;margin-bottom:45px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:#111e31;border:1px solid #233b59;border-radius:15px;padding:28px 20px;text-align:center;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#279dff}
+.card h3{color:#48aaff;font-size:22px;margin-bottom:20px}
+.speed{font-size:31px;font-weight:bold;margin:15px 0}
+.card p{color:#aabbd1;line-height:1.8}
+.note{color:#71849d;font-size:12px;margin-top:25px;text-align:center}
+.info{background:#0d1728}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px}
+.info-item{padding:25px;border-left:3px solid #279dff;background:#111e31;border-radius:8px}
+.info-item h3{margin-bottom:10px;color:#48aaff}
+.info-item p{color:#aabbd1;line-height:1.6}
+form{max-width:520px;margin:auto;background:#111e31;border:1px solid #233b59;padding:30px;border-radius:15px}
+input,select{width:100%;padding:14px;margin:9px 0;background:#091322;border:1px solid #2b4564;border-radius:8px;color:white;font-size:15px}
+form button{width:100%;margin-top:15px}
+#result{color:#55b5ff;text-align:center;margin-top:15px}
+footer{padding:35px 7%;background:#050a12;text-align:center;color:#71849d;line-height:2}
+@media(max-width:650px){header{padding:15px;height:auto;gap:15px;flex-direction:column}nav a{margin:0 8px}section{padding:55px 5%}.hero{padding:80px 15px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TABLE <span>PROVIDER</span></div>
+<nav>
+<a href="#home">Главная</a>
+<a href="#tariffs">Тарифы</a>
+<a href="#about">О нас</a>
+<a href="#connect">Подключение</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="tag">НОВОЕ ПОКОЛЕНИЕ ИНТЕРНЕТА</div>
+<h1>ИНТЕРНЕТ С <span>TABLE</span></h1>
+<p>Домашний интернет. Новые возможности.<br>Технологии будущего начинаются здесь.</p>
+<a href="#tariffs" class="btn">Выбрать тариф</a>
+</div>
+
+<section id="tariffs">
+<h2 class="heading">Наши тарифы</h2>
+<p class="sub">Выбери скорость для своего дома</p>
+<div class="cards">
+<div class="card">
+<h3>START</h3>
+<div class="speed">100</div>
+<p>Мбит/с</p>
+<p>Для повседневных задач</p>
+</div>
+<div class="card">
+<h3>PLUS</h3>
+<div class="speed">300</div>
+<p>Мбит/с</p>
+<p>Для семьи и развлечений</p>
+</div>
+<div class="card">
+<h3>PRO</h3>
+<div class="speed">500</div>
+<p>Мбит/с</p>
+<p>Для игр и работы</p>
+</div>
+<div class="card">
+<h3>ULTRA</h3>
+<div class="speed">1000</div>
+<p>Мбит/с</p>
+<p>Максимальная скорость</p>
+</div>
+</div>
+<p class="note">Скорости являются планируемыми параметрами тарифов. Подключение и цены пока не доступны.</p>
+</section>
+
+<section class="info" id="about">
+<h2 class="heading">Почему TABLE?</h2>
+<p class="sub">Мы создаём интернет-провайдера нового поколения</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Скорость</h3>
+<p>Планируем высокоскоростной домашний интернет.</p>
+</div>
+<div class="info-item">
+<h3>Технологии</h3>
+<p>Разработка собственной сетевой инфраструктуры.</p>
+</div>
+<div class="info-item">
+<h3>Поддержка</h3>
+<p>Помощь абонентам и развитие сервиса.</p>
+</div>
+</div>
+</section>
+
+<section id="connect">
+<h2 class="heading">Заявка на подключение</h2>
+<p class="sub">Оставь заявку на будущий интернет TABLE</p>
+<form id="request">
+<input id="name" placeholder="Твоё имя" required>
+<input id="contact" placeholder="Контакт для связи" required>
+<select id="tariff">
+<option>TABLE START — 100 Мбит/с</option>
+<option>TABLE PLUS — 300 Мбит/с</option>
+<option>TABLE PRO — 500 Мбит/с</option>
+<option>TABLE ULTRA — 1000 Мбит/с</option>
+</select>
+<button class="btn" type="submit">Отправить заявку</button>
+<p id="result"></p>
+</form>
+<p class="note">Демонстрационная форма. Заявки пока никуда не отправляются.</p>
+</section>
+
+<footer>
+<div class="logo">TABLE <span>PROVIDER</span></div>
+<p>Домашний интернет нового поколения</p>
+<p>© 2026 TABLE PROVIDER. Все права защищены.</p>
+<p>Проект находится в разработке. Услуги пока не предоставляются.</p>
+</footer>
+
+<script>
+document.getElementById("request").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("result").textContent=
+"Спасибо! Демонстрационная заявка заполнена.";
+});
+</script>
+
+</body>
+</html>
