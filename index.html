@@ -143,8 +143,10 @@ footer{padding:35px 7%;background:#050a12;text-align:center;color:#71849d;line-h
 <p class="sub">Будущая мобильная связь от TABLE</p>
 <div class="mobile-panel">
 <div class="tag">ФИРМЕННЫЙ ФОРМАТ НОМЕРА TABLE</div>
-<div class="mobile-code">+3008 XXX-XXX-XX-XX</div>
-<p style="color:#aabbd1;line-height:1.7">Планируемый формат телефонных номеров TABLE. Код +3008 пока не выделен официально, поэтому номера ещё не работают для звонков и SMS.</p>
+<div class="mobile-code" id="tableNumberDisplay">+3008 XXX-XXX-XX-XX</div>
+<p style="color:#aabbd1;line-height:1.7">Создай демонстрационный номер TABLE. Код +3008 пока не выделен официально, поэтому номер не работает для звонков и SMS.</p>
+<button class="btn" type="button" id="createTableNumber">Создать номер TABLE</button>
+<p id="tableNumberStatus" style="color:#aabbd1;margin-top:14px;line-height:1.6">Нажми кнопку, чтобы сгенерировать пример номера.</p>
 <div class="mobile-features">
 <div class="mobile-feature"><strong>Звонки</strong>Планируемая голосовая связь</div>
 <div class="mobile-feature"><strong>SMS</strong>Отправка и получение сообщений</div>
@@ -166,6 +168,21 @@ document.getElementById("request").addEventListener("submit",function(e){
 e.preventDefault();
 document.getElementById("result").textContent=
 "Спасибо! Демонстрационная заявка заполнена.";
+});
+
+function makeTableDemoNumber(){
+  const digits = Array.from({length:10},()=>Math.floor(Math.random()*10));
+  return "+3008 " + digits.slice(0,3).join("") + "-" +
+    digits.slice(3,6).join("") + "-" +
+    digits.slice(6,8).join("") + "-" +
+    digits.slice(8,10).join("");
+}
+
+document.getElementById("createTableNumber").addEventListener("click",function(){
+  const number = makeTableDemoNumber();
+  document.getElementById("tableNumberDisplay").textContent = number;
+  document.getElementById("tableNumberStatus").textContent =
+    "Демо-номер создан! Это пример для сайта, он не является действующим телефонным номером и не зарезервирован за абонентом.";
 });
 </script>
 
